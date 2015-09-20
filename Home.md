@@ -17,7 +17,7 @@
 ### Developer's guide
 * License
 * API tutorial
-* JavaDoc
+* [JavaDoc](http://feuerstern.bplaced.net/javadocs/f1/)
 * Contributions
 
 ## Deutsche Dokumentation
