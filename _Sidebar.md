@@ -8,6 +8,8 @@
 * Member commands
 * Creating a faction
 * Officer and leader commands
+* Permission setup
+* Diplomacy
 
 ### Administrator's guide
 * General information
@@ -28,6 +30,8 @@
 * Mitgliederbefehle
 * Erstellen einer Fraktion
 * Offiziers- und Anführerbefehle
+* Rechte anpassen
+* Diplomatie
 
 ### Administratorenanleitung
 * Grundlegende Informationen
