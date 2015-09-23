@@ -13,7 +13,7 @@ Supported, thanks to drtshock and his contributors :)
 ## Known incompatibilities
 Good question. I don't know any. Please contact us, if you find anything.
 
-Factions data
+## Factions data
 Data of older Factions versions should be migrated automatically. There's no converter for data of Factions 2.
 
 # Addons
