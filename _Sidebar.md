@@ -13,6 +13,7 @@
 
 ### Administrator's guide
 * [General information](general-information)
+* [Administrator commands](administrator-commands)
 * [Configuration](configuration)
 * [Permissions](permissions)
 
@@ -35,5 +36,6 @@
 
 ### Administratorenanleitung
 * [Grundlegende Informationen](grundlegende-informationen)
+* [Administratorenbefehle](administratorenbefehle)
 * [Konfiguration](konfiguration)
 * [Permissions](permissions)
