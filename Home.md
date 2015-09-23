@@ -38,4 +38,4 @@
 * [Grundlegende Informationen](grundlegende-informationen)
 * [Administratorenbefehle](administratorenbefehle)
 * [Konfiguration](konfiguration)
-* [Permissions](permissions)
+* [Rechte](rechte)
