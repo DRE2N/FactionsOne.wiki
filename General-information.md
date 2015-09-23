@@ -14,6 +14,8 @@ As of v1.9.10, FactionChat officially supports FactionsOne.
 
 FactionMobs works fine with Factions 1.8.2 and FactionsOne, even though it does not support it.
 
-## Dynmap-Factions
+## [Dynmap-Factions](http://dev.bukkit.org/bukkit-plugins/dynmap-factions/)
+> Dynmap-Factions provides a simple way to add visibility of Faction territories on Dynmap's maps. The plugin depends on the presence of both Dynmap and Factions, and interacts directly with the Factions API. Updates to territories are automatically processed (on a settable period - default is once per 5 minutes (300 seconds)). By default, the plugin will be active after simply installing it (by unzipping the distribution into the plugins/ directory and restarting the server).
+~mikeprimm, author of Dynmap-Factions
 
 Latest versions of Dynmap-Factions do not support Factions 1.8.2 or FactionsOne, but [this one](http://dev.bukkit.org/bukkit-plugins/dynmap-factions/files/20-v0-72-for-factions-v1-8-x/) works fine.
