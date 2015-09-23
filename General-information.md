@@ -19,3 +19,14 @@ FactionMobs works fine with Factions 1.8.2 and FactionsOne, even though it does 
 ~mikeprimm, author of Dynmap-Factions
 
 Latest versions of Dynmap-Factions do not support Factions 1.8.2 or FactionsOne, but [this one](http://dev.bukkit.org/bukkit-plugins/dynmap-factions/files/20-v0-72-for-factions-v1-8-x/) works fine.
+
+## [FactionsAlias](http://dev.bukkit.org/bukkit-plugins/factionsalias/)
+> FactionsAlias add's sub-command aliases to the factions "/f" command without the need of modifying the plugin.
+
+> So the configuration guide shows you an example of making /f power point to /f p (as it was changed in Factions 2.x.
+
+> However, you could also make, for example /f arena point to /warp factions_arena - it's easy!
+~MarkehMe, author of FactionsAlias
+
+Should work fine with FactionsOne as it supports v1.8.2.
+
