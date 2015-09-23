@@ -2,38 +2,38 @@
 
 ## English documentation
 ### User's guide
-* About Factions
-* The faction and its members
-* Joining a faction
-* Member commands
-* Creating a faction
-* Officer and leader commands
-* Permission setup
-* Diplomacy
+* [About Factions](about-factions)
+* [The faction and its members](the-faction-and-its-members)
+* [Joining a faction](joining-a-faction)
+* [Member commands](member-commands)
+* [Creating a faction](creating-a-faction)
+* [Officer and leader commands](officer-and-leader-commands)
+* [Permission and flag setup](permission-and-flag-setup)
+* [Diplomacy](diplomacy)
 
 ### Administrator's guide
-* General information
-* Configuration
-* Permissions
+* [General information](general-information)
+* [Configuration](configuration)
+* [Permissions](permissions)
 
 ### Developer's guide
-* License
-* API tutorial
+* [License](https://github.com/DRE2N/FactionsOne/blob/FactionsOne/licenses/LGPL.txt)
+* [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/f1/)
-* Contributions
+* [Contributions](contributions)
 
 ## Deutsche Dokumentation
 ### Benutzeranleitung
-* Über Factions
-* Die Fraktion und ihre Mitglieder
-* Beitritt in eine Fraktion
-* Mitgliederbefehle
-* Erstellen einer Fraktion
-* Offiziers- und Anführerbefehle
-* Rechte anpassen
-* Diplomatie
+* [Über Factions](über-factions)
+* [Die Fraktion und ihre Mitglieder](die-fraktion-und-ihre-mitglieder)
+* [Beitritt in eine Fraktion](beitritt-in-eine-fraktion)
+* [Mitgliederbefehle](mitgliederbefehle)
+* [Erstellen einer Fraktion](erstellen-einer-fraktion)
+* [Offiziers- und Anführerbefehle](offiziers--und-anführerbefehle)
+* [Rechte und Flags anpassen](rechte-und-flags-anpassen)
+* [Diplomatie](diplomatie)
 
 ### Administratorenanleitung
-* Grundlegende Informationen
-* Konfiguration
-* Permissions
+* [Grundlegende Informationen](grundlegende-informationen)
+* [Konfiguration](konfiguration)
+* [Permissions](permissions)
