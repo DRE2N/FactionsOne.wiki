@@ -1,3 +1,21 @@
+# The history of Factions
+
+# Compatibility
+## Server
+Bukkit 1.8.3 and higher. Factions doesn't rely on internals and works stable with many versions. It worked from 1.3.x to 1.8 without changes; SpigotMC's 1.8.3 update was the first one that broke it. FactionsOne is updated and optimized for 1.8.3 and higher.
+
+## Java
+Builds are compiled against Java 7.
+
+## UUIDs
+Supported, thanks to drtshock and his contributors :)
+
+## Known incompatibilities
+Good question. I don't know any. Please contact us, if you find anything.
+
+Factions data
+Data of older Factions versions should be migrated automatically. There's no converter for data of Factions 2.
+
 # Addons
 ## [FactionChat](http://dev.bukkit.org/bukkit-plugins/factionchat/)
 
@@ -30,3 +48,4 @@ Latest versions of Dynmap-Factions do not support Factions 1.8.2 or FactionsOne,
 
 Should work fine with FactionsOne as it supports v1.8.2.
 
+# [Development builds](http://feuerstern.bplaced.net/files/downloads/f1)
