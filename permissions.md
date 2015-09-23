@@ -1,0 +1,1 @@
+For now, have a look at [this](https://github.com/DRE2N/FactionsOne/blob/FactionsOne/src/main/resources/plugin.yml).
