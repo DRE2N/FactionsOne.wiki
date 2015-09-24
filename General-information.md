@@ -3,9 +3,9 @@
 Factions is a famous guild pvp manager created in early 2011 by the Massivecraft team. See [here](http://massivecraft.com/Factions) for more information.
 
 ## What is FactionsOne?
-In 2013, the plugin has been recoded from scrap. Factions 2.x was born, which has many changes and more features. Unfortunately, the rewrite caused some side effects as well: Many server owners consider Factions 2 to be junk crowded and too complex. It depends on another library plugin called mCore and it doesn't work with many different Bukkit versions. Old Factions 1 was easy to understand, standalone and stable at every finished Bukkit implementation and Minecraft versions from 1.3.2 to 1.8. The UUID update 1.7.6 caused that user data is lost when a player changes his name, but fortunately, drtshock updated Factions 1.6.9.5 to support UUIDs. externo6 applied this update to Factions 1.8.2, which is the last version of Factions 1.
+In 2013, the plugin has been recoded from scratch. Factions 2.x was born, which has many changes and more features. Unfortunately, the rewrite caused some side effects as well: Many server owners consider Factions 2.x to be junk crowded and too complex. It depends on another library plugin called mCore and it doesn't work with many different Bukkit versions. Old Factions 1.x was easy to understand, standalone and stable at every finished Bukkit implementation and Minecraft versions from 1.3.2 to 1.8. The UUID update 1.7.6 caused that user data is lost when a player changes his name, but fortunately, drtshock updated Factions 1.6.9.5 to support UUIDs. externo6 applied this update to Factions 1.8.2, which is the last version of Factions 1.x.
 
-When the SpigotMC team updated Bukkit to 1.8.3, they changed the internal position of Google's GSON library. externo6's version hasn't been updated to find it at the new position, so I decided to do that myself.
+When the SpigotMC team updated Bukkit to 1.8.3, they changed the internal position of Google's GSON library. externo6's version hasn't been updated to find it at the new position, so we decided to do that ourselves.
 
 To answer the question: FactionsOne is Factions 1.8.2 with UUID support for CraftBukkit 1.8.3 and higher.
 
