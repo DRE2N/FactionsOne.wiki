@@ -13,3 +13,22 @@ Similarly to getting the FPlayer, you can get a faction using the Factions class
 
 # Events
 The API of Factions provides many events for addons to hook into them. Have a look at them in the [JavaDoc](http://feuerstern.bplaced.net/javadocs/f1/com/massivecraft/factions/event/package-summary.html).
+
+# Checking for Factions version
+To provide the best compatibility, FactionsOne tries to keep everything exactly like in the original Factions 1.8.2. If you need to check if the Factions version is FactionsOne, check for the final strings of the Patch class (as of v1.2):
+
+`com.massivecraft.factions.Patch.NAME`
+
+="FactionsOne".
+
+`com.massivecraft.factions.Patch.VERSION`
+
+=The FactionsOne version, e.g. "1.2".
+
+`com.massivecraft.factions.Patch.MAINTAINER`
+
+=My name: "Sataniel".
+
+`com.massivecraft.factions.Patch.AUTHORS`
+
+=The authors who created Factions and updated it to support UUIDs.
