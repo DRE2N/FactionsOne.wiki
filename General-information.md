@@ -34,12 +34,16 @@ Data of older Factions versions should be migrated automatically. There's no con
 
 ~James137137, author of FactionChat
 
-As of v1.9.10, FactionChat officially supports FactionsOne.
-
 ## [FactionMobs](http://dev.bukkit.org/bukkit-plugins/faction-mobs/)
 > Want some guards to defend your territory? Faction Mobs allows you to spawn mobs aligned to your faction! They'll attack enemy players and monsters! You can even order your mobs around. Make them follow you or patrol an area.
 
 ~Scyntrus, author of FactionMobs
+As of v1.9.10, FactionChat officially supports FactionsOne.
+
+## [FactionsLWCBridge](https://www.spigotmc.org/resources/factionslwcbridge.18079//)
+> FactionsLWCBridge is an addon for FactionsOne and LWC / EntityLWC. It allows faction leaders to remove and / or bypass all protections in their territory.
+
+~Sataniel, author of FactionsLWCBridge
 
 FactionMobs works fine with Factions 1.8.2 and FactionsOne, even though it does not support it.
 
