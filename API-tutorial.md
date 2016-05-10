@@ -35,7 +35,7 @@ To provide the best compatibility, FactionsOne tries to keep everything exactly 
 
 # Repo
 
-´´´
+```
         <dependency>
             <groupId>io.github.dre2n</groupId>
             <artifactId>factionsone</artifactId>
@@ -46,4 +46,4 @@ To provide the best compatibility, FactionsOne tries to keep everything exactly 
             <id>dre2n-repo</id>
             <url>http://feuerstern.bplaced.net/repo/</url>
         </repository>
-´´´
+```
