@@ -32,3 +32,18 @@ To provide the best compatibility, FactionsOne tries to keep everything exactly 
 `com.massivecraft.factions.Patch.AUTHORS`
 
 =The authors who created Factions and updated it to support UUIDs.
+
+# Repo
+
+´´´
+        <dependency>
+            <groupId>io.github.dre2n</groupId>
+            <artifactId>factionsone</artifactId>
+            <version>1.3-SNAPSHOT</version>
+        </dependency>
+...
+        <repository>
+            <id>dre2n-repo</id>
+            <url>http://feuerstern.bplaced.net/repo/</url>
+        </repository>
+´´´
