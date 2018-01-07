@@ -1,1 +1,1 @@
-Niggers rly
+Seite ist nicht korrekt eingestellt!
