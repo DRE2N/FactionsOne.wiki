@@ -1,1 +1,1 @@
-Wiki: © 2018 Daniel Saucock and contributors, licensed under MIT, modified by Northings
+jk
