@@ -1,1 +1,1 @@
-Remove write access please
+most of the wiki got deleted
