@@ -1,1 +1,1 @@
-you're gay, you should've removed write access
+Remove write access please
