@@ -1,1 +1,1 @@
-Jacked, fix your fucking permissions for a start.
+Fix permissions please
